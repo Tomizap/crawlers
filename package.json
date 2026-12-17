@@ -31,7 +31,7 @@
     "got": "^14.6.6",
     "libphonenumber-js": "^1.12.42",
     "lodash": "^4.18.1",
-    "mongodb": "^6.8.0",
+    "mongodb": "^7.10.1",
     "mongoose": "^8.5.3",
     "ollama": "^0.6.3",
     "p-queue": "^8.1.0",
